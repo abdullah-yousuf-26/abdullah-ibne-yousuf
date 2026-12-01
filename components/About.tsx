@@ -1,4 +1,5 @@
 "use client";
+import JourneyTimeline from "./JourneyTimeline";
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import type { MotionValue } from "framer-motion";
@@ -57,16 +58,7 @@ export default function About() {
         </Reveal>
         <Reveal delay={0.1}>
           <h3 className="font-display text-2xl font-light">My journey</h3>
-          <ol className="mt-5 space-y-6 border-l border-fg/10 pl-6">
-            {about.timeline.map((t) => (
-              <li key={t.title} className="relative">
-                <span className="absolute -left-[1.9rem] top-1.5 h-2.5 w-2.5 rounded-full bg-a1" />
-                <p className="text-sm text-muted">{t.year}</p>
-                <p className="font-display text-lg">{t.title}</p>
-                <p className="mt-1 text-sm text-muted">{t.text}</p>
-              </li>
-            ))}
-          </ol>
+          <JourneyTimeline />
         </Reveal>
       </div>
     </section>

@@ -1,7 +1,7 @@
 // Everything you see on the site lives here. Replace the placeholders with your own details.
 export const profile = {
   name: "Abdullah Ibne Yousuf",
-  initials: "YN",
+  initials: "Yousuf",
   role: "Full Stack Web Developer",
   photo: "/me.png", // put your photo at public/me.png
   tagline: "I turn ideas into fast, accessible products, from the interface people touch to the API behind it.",
@@ -23,20 +23,24 @@ export const about = {
   statement:
     "I’m a full stack developer who enjoys turning rough ideas into fast, accessible products. I care about clean interfaces, dependable back ends, and the small details people feel but rarely notice. Right now I’m building projects, learning in public, and looking for my first team to grow with.",
   facts: [
-    { k: "Focus", v: "Full stack web development" },
-    { k: "Education", v: "Add your degree and institute" },
-    { k: "Languages", v: "English, add more" },
-    { k: "Open to", v: "Junior roles, internships, freelance" },
+    { k: "Focus", v: "Full-Stack Development & Building Real-World Projects" },
+    { k: "Education", v: "BSc in Computer Science & Engineering at Independent University, Bangladesh (IUB)" },
+    { k: "Languages", v: "Bangla & English" },
+    { k: "Open to", v: "Junior Developer Roles, Freelance & Collaboration" },
   ],
   now: [
-    "Building a full stack project with Next.js and PostgreSQL",
-    "Learning testing and system design",
-    "Writing about what I learn along the way",
+    "Building full-stack web applications using Next.js, React, Node.js and MongoDB",
+    "Working as a Junior Developer at TouchPad Solutions",
+    "Improving my skills in backend development, database design and software architecture",
+    "Exploring AI integration and modern web technologies",
+    "Turning ideas into practical, real-world projects"
   ],
   timeline: [
-    { year: "2023", title: "Started learning web development", text: "Replace with your own story." },
-    { year: "2024", title: "Built my first full stack project", text: "What it did and what you learned." },
-    { year: "2025", title: "Now: sharpening my skills", text: "Courses, open source, freelance work." },
+    { year: "2022", title: "Started my CSE journey", text: "Began my undergraduate studies in Computer Science & Engineering at Independent University, Bangladesh." },
+    { year: "2023", title: "Exploring web development", text: "Started exploring web technologies, programming, and the possibilities of building for the web." },
+    { year: "2024", title: "Building my foundation", text: "Focused on improving my programming skills and developing my understanding of web development." },
+    { year: "2025", title: "Entered the industry", text: "Started working as a Junior Developer at TouchPad Solutions and began gaining practical experience through real projects." },
+    { year: "2026", title: "Growing as a developer", text: "Building projects with modern technologies, improving my full-stack skills, and working towards becoming a confident software developer." },
   ],
 };
 

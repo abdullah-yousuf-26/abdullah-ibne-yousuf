@@ -35,7 +35,7 @@ export default function Navbar() {
           className="glass relative flex w-full max-w-3xl items-center justify-between rounded-full py-2 pl-5 pr-2"
         >
           <a href="#home" className="font-display text-xl font-medium">
-            {profile.initials}<span className="text-a1">.</span>
+            {profile.initials}
           </a>
           <ul className="hidden items-center gap-1 md:flex">
             {nav.map((n) => (

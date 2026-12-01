@@ -68,11 +68,11 @@ export default function Contact() {
             <div className="grid gap-4 sm:grid-cols-2">
               <label className="block text-sm">
                 <span className="mb-1.5 block text-muted">Name</span>
-                <input name="name" required autoComplete="name" placeholder="Ada Lovelace" className={field} />
+                <input name="name" required autoComplete="name" placeholder="Enter Your Name" className={field} />
               </label>
               <label className="block text-sm">
                 <span className="mb-1.5 block text-muted">Email</span>
-                <input name="email" type="email" required autoComplete="email" placeholder="ada@example.com" className={field} />
+                <input name="email" type="email" required autoComplete="email" placeholder="abc@example.com" className={field} />
               </label>
             </div>
             <label className="block text-sm">
