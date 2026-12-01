@@ -7,7 +7,7 @@ const sans = Manrope({ subsets: ["latin"], variable: "--font-sans" });
 const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-display" });
 
 export const metadata: Metadata = {
-  title: "Your Name | Full Stack Web Developer",
+  title: "Abdullah Ibne Yousuf | Full Stack Web Developer",
   description: "Portfolio of a full stack web developer building fast, accessible products with Next.js, TypeScript and Node.js.",
 };
 
